@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EXITO TEXTIL</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #ff5f6d, #ffc371);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #222;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav button {
+            background: #ff5f6d;
+            border: none;
+            color: white;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+        section {
+            padding: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            color: #ff5f6d;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 id="title">EXITO TEXTIL</h1>
+    <p id="subtitle">Calidad y color para tus proyectos</p>
+</header>
+
+<nav>
+    <a href="#home" id="navHome">Inicio</a>
+    <a href="#about" id="navAbout">Nosotros</a>
+    <a href="#products" id="navProducts">Telas</a>
+    <a href="#services" id="navServices">Servicios</a>
+    <a href="#contact" id="navContact">Contacto</a>
+    <button onclick="changeLang()">ES / EN</button>
+</nav>
+
+<section id="home">
+    <h2 id="homeTitle">Bienvenidos</h2>
+    <p id="homeText">
+        Somos especialistas en la venta de telas de alta calidad para moda, decoración y proyectos industriales.
+    </p>
+</section>
+
+<section id="about">
+    <h2 id="aboutTitle">Sobre Nosotros</h2>
+    <p id="aboutText">
+        Contamos con años de experiencia ofreciendo telas modernas, resistentes y coloridas a precios competitivos.
+    </p>
+</section>
+
+<section id="products">
+    <h2 id="productsTitle">Catálogo de Telas</h2>
+    <div class="grid">
+        <div class="card" id="p1">Algodón</div>
+        <div class="card" id="p2">Lino</div>
+        <div class="card" id="p3">Seda</div>
+        <div class="card" id="p4">Poliéster</div>
+    </div>
+</section>
+
+<section id="services">
+    <h2 id="servicesTitle">Servicios</h2>
+    <ul id="servicesList">
+        <li>Corte personalizado</li>
+        <li>Ventas al por mayor</li>
+        <li>Asesoría textil</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2 id="contactTitle">Contacto</h2>
+    <p id="contactText">📍 Dirección | 📞 Teléfono | ✉️ Email</p>
+</section>
+
+<footer>
+    <p>© 2026 EXITO Textil</p>
+</footer>
+
+<script>
+let lang = "es";
+
+function changeLang() {
+    if (lang === "es") {
+        lang = "en";
+        title.innerText = EXITO TEXTIL";
+        subtitle.innerText = "Quality and color for your projects";
+        navHome.innerText = "Home";
+        navAbout.innerText = "About Us";
+        navProducts.innerText = "Fabrics";
+        navServices.innerText = "Services";
+        navContact.innerText = "Contact";
+        homeTitle.innerText = "Welcome";
+        homeText.innerText = "We specialize in high-quality fabrics for fashion, decoration and industrial projects.";
+        aboutTitle.innerText = "About Us";
+        aboutText.innerText = "Years of experience offering modern, durable and colorful fabrics.";
+        productsTitle.innerText = "Fabric Catalog";
+        p1.innerText = "Cotton";
+        p2.innerText = "Linen";
+        p3.innerText = "Silk";
+        p4.innerText = "Polyester";
+        servicesTitle.innerText = "Services";
+        servicesList.innerHTML = `
+            <li>Custom cutting</li>
+            <li>Wholesale sales</li>
+            <li>Textile consulting</li>`;
+        contactTitle.innerText = "Contact";
+        contactText.innerText = "📍 Address | 📞 Phone | ✉️ Email";
+    } else {
+        location.reload();
+    }
+}
+</script>
+
+</body>
+</html>
